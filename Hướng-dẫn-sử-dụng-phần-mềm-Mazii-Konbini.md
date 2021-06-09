@@ -16,6 +16,11 @@ Do nhận thấy sự bất tiện đó nên tác giả đã tạo ra phần m�
 2. Tăng tốc độ tối đa từ khi copy từ cần dịch đến khi có kết quả, bỏ qua những nội dung không cần thiết như banner quảng cáo, mục từ gợi ý... như ở trang web chính.
 
 # Hướng dẫn cài đặt
+## Môi trường cài đặt
+OS: Windows 10  
+.Net Framework version 5.0(v5.0.0) trở lên  
+Microsoft Edge WebView2 Runtime  
+## Cấu trúc folder kiểm thử
 Do vẫn đang trong quá trình phát triển và lưu hành nội bộ, nên người dùng có thể chạy luôn phần mềm từ folder debug của project.
 Quyền truy cập sẽ được tác giả cung cấp đến từng người cụ thể.
 Folder này có cấu trúc như sau:
@@ -26,5 +31,9 @@ Folder này có cấu trúc như sau:
 >         \- MaziiKonbini_1200.zip //File zip chứa folder debug của phần mềm  
 >         \- MaziiKonbini_1500.zip //Tên file zip có dạng [Tên phần mềm]_[Thời gian up lên].zip  
           
-
+## Các bước cài đặt môi trường
+1. Cài đặt .Net Framework
+2. Cài đặt Microsoft Edge WebView2 Runtime
+3. Xác nhận cài đặt môi trường
+4.
 # Hướng dẫn sử dụng
