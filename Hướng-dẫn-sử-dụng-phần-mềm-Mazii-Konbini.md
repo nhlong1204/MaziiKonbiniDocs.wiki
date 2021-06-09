@@ -10,9 +10,21 @@ Những thao tác để có được nghĩa dịch thường gồm các bước 
 5. Paste từ cần dịch vào ô tìm kiếm
 6. Ấn Enter/bấm nút tìm kiếm và đợi kết quả trả về
 Như vậy là mất khoảng 6 bước mới có kết quả của từ cần dịch và trang web cũng hiện ra những thông tin không cần thiết như banner quảng cáo hay mục từ gợi ý vv...
+
 Do nhận thấy sự bất tiện đó nên tác giả đã tạo ra phần mềm này với 2 mục đích chính là:
 1. Giảm tối đa thao tác để có được từ cần dịch.
 2. Tăng tốc độ tối đa từ khi copy từ cần dịch đến khi có kết quả, bỏ qua những nội dung không cần thiết như banner quảng cáo, mục từ gợi ý... như ở trang web chính.
 
 # Hướng dẫn cài đặt
+Do vẫn đang trong quá trình phát triển và lưu hành nội bộ, nên người dùng có thể chạy luôn phần mềm từ folder debug của project.
+Quyền truy cập sẽ được tác giả cung cấp đến từng người cụ thể.
+Folder này có cấu trúc như sau:
+
+> * MaziiKonbiniFB.xlsx //File chứa feedback của người dùng  
+> * Applications //Folder chứa các phiên bản phần mềm  
+>     * 20210601 //Folder chứa phiên bản phần mềm theo ngày   
+>         \- MaziiKonbini_1200.zip //File zip chứa folder debug của phần mềm  
+>         \- MaziiKonbini_1500.zip //Tên file zip có dạng [Tên phần mềm]_[Thời gian up lên].zip  
+          
+
 # Hướng dẫn sử dụng
