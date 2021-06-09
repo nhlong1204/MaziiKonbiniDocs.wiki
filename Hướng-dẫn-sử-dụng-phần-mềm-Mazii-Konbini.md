@@ -33,7 +33,7 @@ Folder này có cấu trúc như sau:
           
 ## Các bước cài đặt môi trường
 1. Cài đặt .Net Framework
-
+![.Net install](https://github.com/nhlong1204/MaziiKonbiniDocs/blob/main/DotNet_Install.png)
 2. Cài đặt Microsoft Edge WebView2 Runtime
 3. Xác nhận cài đặt môi trường
 4.
