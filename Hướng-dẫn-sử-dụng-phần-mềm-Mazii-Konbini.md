@@ -65,13 +65,13 @@ Người dùng cũng có thể copy trực tiếp text đang hiển thị trên 
     ![Usage copy flow](https://github.com/nhlong1204/MaziiKonbiniDocs/blob/main/Usage_Translate_Flow.PNG)
 
 ### 2.2 Khởi động cùng Windows  
-Trên giao diện chính, bấm chọn dropdown **Option** , ở dropdown sổ xuống chọn Start with Windows.  
+Trên giao diện chính, bấm chọn dropdown **Option** , ở dropdown sổ xuống chọn **Start with Windows**.  
 Khi option này được chọn(tick xanh) thì mỗi lần khởi động Windows, phần mềm cũng sẽ tự động khởi động theo.  
 Bấm chọn lại một lần nữa(không tick xanh) để phần mềm không khởi đông cùng Window nữa.  
     ![Start with win dows](https://github.com/nhlong1204/MaziiKonbiniDocs/blob/main/Usage_StartWithWindows.PNG)  
 
 ### 2.3 Vô hiệu hóa tạm thời chức năng dịch nhanh Nhật - Việt  
-Trên giao diện chính, bấm chọn dropdown **Option** , ở dropdown sổ xuống chọn Temporarily disable.   
+Trên giao diện chính, bấm chọn dropdown **Option** , ở dropdown sổ xuống chọn **Temporarily disable**.   
 Khi option này được chọn(tick xanh) thì phần mềm tạm thời sẽ không thực hiện tự động dịch khi người dùng ấn copy text(CTRL + C).  
 Bấm chọn lại một lần nữa(không tick xanh) để phần mềm hoạt động trở lại bình thường.  
     ![Temporarily disable](https://github.com/nhlong1204/MaziiKonbiniDocs/blob/main/Usage_TemporarilyDisable.PNG)
