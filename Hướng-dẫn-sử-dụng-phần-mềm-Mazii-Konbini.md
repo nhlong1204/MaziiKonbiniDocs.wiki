@@ -32,7 +32,7 @@ Folder này có cấu trúc như sau:
 >         \- MaziiKonbini_1500.zip //Tên file zip có dạng [Tên phần mềm]_[Thời gian up lên].zip  
           
 ## Các bước cài đặt môi trường
-1. Cài đặt .Net 5.0 Runtime  
+### 1. Cài đặt .Net 5.0 Runtime  
 * Vào trang web dưới đây:  
 https://dotnet.microsoft.com/download/dotnet/5.0/runtime
 * Chọn tab Windows, ở phần **Run desktop apps**, chọn mục download phù hợp với phiên bản Windows của người dùng rồi cài đặt  
@@ -41,33 +41,38 @@ https://dotnet.microsoft.com/download/dotnet/5.0/runtime
 Nếu máy tính của người dùng chưa cài đặt .Net Runtime thì một dialog như bên dưới sẽ hiển thị, chọn Yes để tự động cài đặt  
 ![.Net install](https://github.com/nhlong1204/MaziiKonbiniDocs/blob/main/DotNet_Install.png)  
 
-2. Cài đặt Microsoft Edge WebView2 Runtime
+### 2. Cài đặt Microsoft Edge WebView2 Runtime
 * Vào trang web dưới đây:  
 https://developer.microsoft.com/en-us/microsoft-edge/webview2/
 * Ở phần **Evergreen Standalone Installer**, chọn mục download phù hợp với phiên bản Windows của người dùng rồi cài đặt  
 ![Webview2 runtime install](https://github.com/nhlong1204/MaziiKonbiniDocs/blob/main/Webview2__Runtime_Install.PNG)
-3. Xác nhận cài đặt môi trường
+### 3. Xác nhận cài đặt môi trường
 * Click vào file chạy của phần mềm(MaziiKonbiniWV.exe)  
 * Sau khi giao diện phần mềm hiện lên, chọn một từ tiếng Nhật rồi ấn tổ hợp phím CTRL + C  
 Nếu kết quả dịch hiện lên như hình bên dưới là môi trường đã cài đặt thành công và phần mềm đã sẵn sàng để hoạt động.  
 Từ ví dụ: 価値  
 ![App running confirm](https://github.com/nhlong1204/MaziiKonbiniDocs/blob/main/AppRunning_Confirm.PNG)
 
-# Hướng dẫn sử dụng
-1. Danh sách chức năng  
-    1.1 Dịch nhanh Nhật - Việt  
-    1.2 Khởi động cùng Windows  
-    1.3 Vô hiệu hóa tạm thời chức năng dịch nhanh Nhật - Việt  
-2. Chi tiết thao tác với chức năng  
-    2.1 Dịch nhanh Nhật - Việt  
+# Hướng dẫn sử dụng  
+## 1. Danh sách chức năng  
+* Dịch nhanh Nhật - Việt  
+* Khởi động cùng Windows  
+* Vô hiệu hóa tạm thời chức năng dịch nhanh Nhật - Việt  
+## 2. Chi tiết thao tác với chức năng  
+**2.1 Dịch nhanh Nhật - Việt**  
     Với những từ cần dịch, chỉ cần bôi đen rồi ấn tổ hợp phím CTRL + C, phần mềm sẽ tự động hiển thị nội dung lấy từ trang web mazii.net lên giao diện.  
     Người dùng cũng có thể copy trực tiếp text đang hiển thị trên giao diện của phần mềm.  
     ![Usage copy flow](https://github.com/nhlong1204/MaziiKonbiniDocs/blob/main/Usage_Translate_Flow.PNG)
 
-    2.2 Khởi động cùng Windows  
+**2.2 Khởi động cùng Windows**  
     Trên giao diện chính, bấm chọn dropdown **Option** , ở dropdown sổ xuống chọn Start with Windows.  
     Khi option này được chọn(tick xanh) thì mỗi lần khởi động Windows, phần mềm cũng sẽ tự động khởi động theo  
     Bấm chọn lại một lần nữa(không tick xanh) để phần mềm không khởi đông cùng Window nữa.  
-![Start with win dows](https://github.com/nhlong1204/MaziiKonbiniDocs/blob/main/Usage_StartWithWindows.PNG)
-    2.3 Vô hiệu hóa tạm thời chức năng dịch nhanh Nhật - Việt  
- 
+    ![Start with win dows](https://github.com/nhlong1204/MaziiKonbiniDocs/blob/main/Usage_StartWithWindows.PNG)  
+
+**2.3 Vô hiệu hóa tạm thời chức năng dịch nhanh Nhật - Việt**  
+    Trên giao diện chính, bấm chọn dropdown **Option** , ở dropdown sổ xuống chọn Temporarily disable.   
+    Khi option này được chọn(tick xanh) thì phần mềm tạm thời sẽ không thực hiện tự động dịch khi người dùng ấn copy text(CTRL + C).  
+    Bấm chọn lại một lần nữa(không tick xanh) để phần mềm hoạt động trở lại bình thường.  
+    ![Temporarily disable](https://github.com/nhlong1204/MaziiKonbiniDocs/blob/main/Usage_TemporarilyDisable.PNG)
+    
