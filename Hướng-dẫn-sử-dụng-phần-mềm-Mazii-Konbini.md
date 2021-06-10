@@ -54,3 +54,20 @@ Từ ví dụ: 価値
 ![App running confirm](https://github.com/nhlong1204/MaziiKonbiniDocs/blob/main/AppRunning_Confirm.PNG)
 
 # Hướng dẫn sử dụng
+1. Danh sách chức năng  
+    1.1 Dịch nhanh Nhật - Việt  
+    1.2 Khởi động cùng Windows  
+    1.3 Vô hiệu hóa tạm thời chức năng dịch nhanh Nhật - Việt  
+2. Chi tiết thao tác với chức năng  
+    2.1 Dịch nhanh Nhật - Việt  
+    Với những từ cần dịch, chỉ cần bôi đen rồi ấn tổ hợp phím CTRL + C, phần mềm sẽ tự động hiển thị nội dung lấy từ trang web mazii.net lên giao diện.  
+    Người dùng cũng có thể copy trực tiếp text đang hiển thị trên giao diện của phần mềm.  
+    ![Usage copy flow](https://github.com/nhlong1204/MaziiKonbiniDocs/blob/main/Usage_Translate_Flow.PNG)
+
+    2.2 Khởi động cùng Windows  
+    Trên giao diện chính, bấm chọn dropdown **Option** , ở dropdown sổ xuống chọn Start with Windows.  
+    Khi option này được chọn(tick xanh) thì mỗi lần khởi động Windows, phần mềm cũng sẽ tự động khởi động theo  
+    Bấm chọn lại một lần nữa(không tick xanh) để phần mềm không khởi đông cùng Window nữa.  
+![Start with win dows](https://github.com/nhlong1204/MaziiKonbiniDocs/blob/main/Usage_StartWithWindows.PNG)
+    2.3 Vô hiệu hóa tạm thời chức năng dịch nhanh Nhật - Việt  
+ 
