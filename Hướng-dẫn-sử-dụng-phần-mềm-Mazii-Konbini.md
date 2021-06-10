@@ -1,5 +1,5 @@
 # Tổng quan
-Tên phần mềm: Mazii Konbini(Mazii convenient)
+Tên phần mềm: Mazii Konbini(Mazii convenient)  
 Trong quá trình làm việc tại Kaopiz, tác giả đã nhận thấy một vấn đề chung phát sinh khi comtor nói riêng và những người làm việc liên quan đến tiếng Nhật nói chung là thao tác khi muốn dịch từ tiếng Nhật sang tiếng Việt còn mất nhiều thời gian.
 Cụ thể là comtor thường tham khảo từ ở từ điển online https://mazii.net/.
 Những thao tác để có được nghĩa dịch thường gồm các bước sau:
