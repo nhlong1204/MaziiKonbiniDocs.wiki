@@ -6,7 +6,7 @@ Những thao tác để có được nghĩa dịch thường gồm các bước 
 1. Mở trang web https://mazii.net/
 2. Mở tài liệu có từ cần dịch
 3. Copy(CTRL + C hoặc chọn copy từ context menu) từ cần dịch
-4. Di chuyển đến/mở lại tab ở bước 1
+4. Di chuyển đến/mở lại browser tab ở bước 1
 5. Paste từ cần dịch vào ô tìm kiếm
 6. Ấn Enter/bấm nút tìm kiếm và đợi kết quả trả về
 Như vậy là mất khoảng 6 bước mới có kết quả của từ cần dịch và trang web cũng hiện ra những thông tin không cần thiết như banner quảng cáo hay mục từ gợi ý vv...
