@@ -32,8 +32,15 @@ Folder này có cấu trúc như sau:
 >         \- MaziiKonbini_1500.zip //Tên file zip có dạng [Tên phần mềm]_[Thời gian up lên].zip  
           
 ## Các bước cài đặt môi trường
-1. Cài đặt .Net Framework
-![.Net install](https://github.com/nhlong1204/MaziiKonbiniDocs/blob/main/DotNet_Install.png)
+1. Cài đặt .Net 5.0 Runtime  
+* Vào trang web dưới đây:  
+https://dotnet.microsoft.com/download/dotnet/5.0/runtime
+* Chọn tab Windows, ở phần Run desktop apps, chọn mục download phù hợp với phiên bản Windows của người dùng  
+![.Net install web](https://github.com/nhlong1204/MaziiKonbiniDocs/blob/main/DotNet_Install_Web.PNG)
+* Cũng có thể cài đặt .Net Runtime bằng cách click trực tiếp vào file chạy của phần mềm(MaziiKonbiniWV.exe).  
+Nếu máy tính của người dùng chưa cài đặt .Net Runtime thì một dialog như bên dưới sẽ hiển thị, chọn Yes để tự động cài đặt  
+![.Net install](https://github.com/nhlong1204/MaziiKonbiniDocs/blob/main/DotNet_Install.png)  
+
 2. Cài đặt Microsoft Edge WebView2 Runtime
 3. Xác nhận cài đặt môi trường
 4.
