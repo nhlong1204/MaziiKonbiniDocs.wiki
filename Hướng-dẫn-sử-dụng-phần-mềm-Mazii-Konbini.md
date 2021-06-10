@@ -66,7 +66,7 @@ Người dùng cũng có thể copy trực tiếp text đang hiển thị trên 
 
 ### 2.2 Khởi động cùng Windows  
 Trên giao diện chính, bấm chọn dropdown **Option** , ở dropdown sổ xuống chọn Start with Windows.  
-Khi option này được chọn(tick xanh) thì mỗi lần khởi động Windows, phần mềm cũng sẽ tự động khởi động theo  
+Khi option này được chọn(tick xanh) thì mỗi lần khởi động Windows, phần mềm cũng sẽ tự động khởi động theo.  
 Bấm chọn lại một lần nữa(không tick xanh) để phần mềm không khởi đông cùng Window nữa.  
     ![Start with win dows](https://github.com/nhlong1204/MaziiKonbiniDocs/blob/main/Usage_StartWithWindows.PNG)  
 
