@@ -47,5 +47,10 @@ https://developer.microsoft.com/en-us/microsoft-edge/webview2/
 * Ở phần **Evergreen Standalone Installer**, chọn mục download phù hợp với phiên bản Windows của người dùng rồi cài đặt  
 ![Webview2 runtime install](https://github.com/nhlong1204/MaziiKonbiniDocs/blob/main/Webview2__Runtime_Install.PNG)
 3. Xác nhận cài đặt môi trường
-4.
+* Click vào file chạy của phần mềm(MaziiKonbiniWV.exe)  
+* Sau khi giao diện phần mềm hiện lên, chọn một từ tiếng Nhật rồi ấn tổ hợp phím CTRL + C  
+Nếu kết quả dịch hiện lên như hình bên dưới là môi trường đã cài đặt thành công và phần mềm đã sẵn sàng để hoạt động.  
+Từ ví dụ: 価値  
+![App running confirm](https://github.com/nhlong1204/MaziiKonbiniDocs/blob/main/AppRunning_Confirm.PNG)
+
 # Hướng dẫn sử dụng
