@@ -76,3 +76,14 @@ Khi option này được chọn(tick xanh) thì phần mềm tạm thời sẽ k
 Bấm chọn lại một lần nữa(không tick xanh) để phần mềm hoạt động trở lại bình thường.  
     ![Temporarily disable](https://github.com/nhlong1204/MaziiKonbiniDocs/blob/main/Usage_TemporarilyDisable.PNG)
     
+# Các lỗi thường gặp  
+## 1. Lỗi Timeout  
+Mỗi lần copy, phần mềm sẽ thực hiện request đến server của Mazii.
+Nhưng để tránh trường hợp server này phản hồi quá lâu dẫn đến treo phần mềm thì mỗi request được set thời gian timeout là 5 giây.
+Nếu sau 5 giây tính từ lúc copy text mà không có phản hồi thì phần mềm sẽ hiển thị thông báo như hình dưới đây:  
+![Error timeout](https://github.com/nhlong1204/MaziiKonbiniDocs/blob/main/ErrorMess_Timeout.PNG)
+
+## 2. Các lỗi ngoại lệ(exception)
+Do data của từ điển Mazii này chưa được chuẩn hóa, nên đôi lúc phần mềm sẽ không xử lý được và phát sinh lỗi.  
+Nếu có ngoại lệ phát sinh thì phần mềm sẽ hiển thị thông báo như hình dưới đây:  
+![Error exception](https://github.com/nhlong1204/MaziiKonbiniDocs/blob/main/ErrorMess_Exception.PNG)
